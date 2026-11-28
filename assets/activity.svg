@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="354" height="158" viewBox="0 0 354 158" role="img">
   <title>GitHub Activity</title>
-  <desc>GitHub Activity · 2026.09.05 – 2026.11.27 · 기여 1,250건, 활동일 54일. 7일 단위 기여 합계 154, 405, 89, 4, 36, 165, 48, 99, 60, 65, 104, 21</desc>
+  <desc>GitHub Activity · 2026.09.06 – 2026.11.28 · 기여 1,250건, 활동일 54일. 7일 단위 기여 합계 154, 440, 54, 4, 36, 165, 51, 96, 61, 64, 104, 21</desc>
   <style>
     text { font-family: system-ui, -apple-system, "Segoe UI", sans-serif; }
     .title { fill: #f0f4f8; font-size: 17px; font-weight: 650; }
@@ -17,18 +17,18 @@
   <text x="112" y="58" class="number" text-anchor="start">54</text>
   <text x="112" y="75" class="muted" text-anchor="start">활동일 / 84일</text>
   <path d="M16 127.5H338" stroke="#44515d"/>
-  <rect x="19" y="112" width="18" height="15" rx="2" fill="#35a779"><title>09.05–09.11 · 154건</title></rect>
-  <rect x="46" y="87" width="18" height="40" rx="2" fill="#64d8a2"><title>09.12–09.18 · 405건</title></rect>
-  <rect x="73" y="118" width="18" height="9" rx="2" fill="#35a779"><title>09.19–09.25 · 89건</title></rect>
-  <rect x="100" y="125" width="18" height="2" rx="2" fill="#35a779"><title>09.26–10.02 · 4건</title></rect>
-  <rect x="127" y="123" width="18" height="4" rx="2" fill="#35a779"><title>10.03–10.09 · 36건</title></rect>
-  <rect x="154" y="111" width="18" height="16" rx="2" fill="#35a779"><title>10.10–10.16 · 165건</title></rect>
-  <rect x="181" y="122" width="18" height="5" rx="2" fill="#35a779"><title>10.17–10.23 · 48건</title></rect>
-  <rect x="208" y="117" width="18" height="10" rx="2" fill="#35a779"><title>10.24–10.30 · 99건</title></rect>
-  <rect x="235" y="121" width="18" height="6" rx="2" fill="#35a779"><title>10.31–11.06 · 60건</title></rect>
-  <rect x="262" y="121" width="18" height="6" rx="2" fill="#35a779"><title>11.07–11.13 · 65건</title></rect>
-  <rect x="289" y="117" width="18" height="10" rx="2" fill="#35a779"><title>11.14–11.20 · 104건</title></rect>
-  <rect x="316" y="125" width="18" height="2" rx="2" fill="#35a779"><title>11.21–11.27 · 21건</title></rect>
-  <text x="16" y="146" class="muted" text-anchor="start">2026.09.05 – 2026.11.27</text>
+  <rect x="19" y="113" width="18" height="14" rx="2" fill="#35a779"><title>09.06–09.12 · 154건</title></rect>
+  <rect x="46" y="87" width="18" height="40" rx="2" fill="#64d8a2"><title>09.13–09.19 · 440건</title></rect>
+  <rect x="73" y="122" width="18" height="5" rx="2" fill="#35a779"><title>09.20–09.26 · 54건</title></rect>
+  <rect x="100" y="125" width="18" height="2" rx="2" fill="#35a779"><title>09.27–10.03 · 4건</title></rect>
+  <rect x="127" y="124" width="18" height="3" rx="2" fill="#35a779"><title>10.04–10.10 · 36건</title></rect>
+  <rect x="154" y="112" width="18" height="15" rx="2" fill="#35a779"><title>10.11–10.17 · 165건</title></rect>
+  <rect x="181" y="122" width="18" height="5" rx="2" fill="#35a779"><title>10.18–10.24 · 51건</title></rect>
+  <rect x="208" y="118" width="18" height="9" rx="2" fill="#35a779"><title>10.25–10.31 · 96건</title></rect>
+  <rect x="235" y="121" width="18" height="6" rx="2" fill="#35a779"><title>11.01–11.07 · 61건</title></rect>
+  <rect x="262" y="121" width="18" height="6" rx="2" fill="#35a779"><title>11.08–11.14 · 64건</title></rect>
+  <rect x="289" y="118" width="18" height="9" rx="2" fill="#35a779"><title>11.15–11.21 · 104건</title></rect>
+  <rect x="316" y="125" width="18" height="2" rx="2" fill="#35a779"><title>11.22–11.28 · 21건</title></rect>
+  <text x="16" y="146" class="muted" text-anchor="start">2026.09.06 – 2026.11.28</text>
   <text x="338" y="146" class="muted" text-anchor="end">7일 단위</text>
 </svg>
