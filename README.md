@@ -18,7 +18,7 @@
 
 <!-- profile-stats:start -->
 <p>
-  <a href="https://github.com/gladhee?tab=overview&amp;from=2026-09-15&amp;to=2026-12-07"><img src="./assets/activity.svg" width="346" alt="GitHub Activity · 2026.09.15 – 2026.12.07 · 기여 986건, 활동일 53일. 7일 단위 기여 합계 284, 51, 4, 46, 163, 43, 106, 71, 66, 87, 22, 43"></a>
+  <a href="https://github.com/gladhee?tab=overview&amp;from=2026-09-16&amp;to=2026-12-08"><img src="./assets/activity.svg" width="346" alt="GitHub Activity · 2026.09.16 – 2026.12.08 · 기여 896건, 활동일 52일. 7일 단위 기여 합계 200, 49, 2, 135, 76, 55, 91, 75, 98, 56, 23, 36"></a>
   <a href="./assets/languages.svg"><img src="./assets/languages.svg" width="346" alt="Most Used Languages · 개인·회사 저장소의 모든 원격 브랜치에서 본인 작성자 커밋이 추가·수정한 비어 있지 않은 소스 줄 비율. 비공개 개인·회사 집계 2026.11.23. TypeScript 85.2%, JavaScript 4.1%, Kotlin 2.5%, Java 2.0%, Python 1.2%, PLpgSQL 1.0%, CSS 1.0%, C 0.65%, Shell 0.64%, HTML 0.56%, C++ 0.40%, HCL 0.31%, SQL 0.21%, Makefile 0.06%, Dockerfile 0.06%, Objective-C 0.04%, Swift 0.04%, Astro 0.03%, Groovy 0.02%, MDX 0.02%, CMake &lt;0.01%, Jupyter Notebook &lt;0.01%, PowerShell &lt;0.01%, jq &lt;0.01%, Go Template &lt;0.01%, Lua &lt;0.01%, Ruby &lt;0.01%, Procfile &lt;0.01%"></a>
 </p>
 
